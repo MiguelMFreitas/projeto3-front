@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html>
 <head>
+  <meta charset="UTF-8">
   <title>Product CRUD</title>
   <link rel="stylesheet" type="text/css" href="style.css">
 </head>
@@ -11,17 +12,36 @@
     <h2>Add Product</h2>
     <label for="name">Name:</label>
     <input type="text" id="name" name="name" required>
+    <label for="description">Description:</label>
+    <input type="text" id="description" name="description">
     <label for="price">Price:</label>
     <input type="number" id="price" name="price" required step="0.01">
     <button type="submit">Add</button>
   </form>
 
+  <form id="update-product-form">
+    <h2>Update Product</h2>
+    <label for="update-id">ID:</label>
+    <input type="number" id="update-id" name="update-id" required readonly>
+    <label for="update-name">Name:</label>
+    <input type="text" id="update-name" name="update-name" required>
+    <label for="update-description">Description:</label>
+    <input type="text" id="update-description" name="update-description">
+    <label for="update-price">Price:</label>
+    <input type="number" id="update-price" name="update-price" required step="0.01">
+    <button type="submit">Save</button>
+  </form>
+
+  <form id="search-product-form">
+    <h2>Search Product by ID</h2>
+    <label for="search-id">ID:</label>
+    <input type="number" id="search-id" name="search-id" required>
+    <button type="submit">Search</button>
+    <div id="search-result"></div>
+  </form>
+
   <ul id="products"></ul>
 
   <script src="app.js"></script>
-  <script>
-    // Call fetchProducts() when the page loads
-    window.addEventListener('load', fetchProducts);
-  </script>
 </body>
 </html>
