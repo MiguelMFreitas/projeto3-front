@@ -1,5 +1,5 @@
 // Endereço do back end: troque localhost pelo IP público da EC2 do back
-const API_URL = 'http://18.231.195.180:3000';
+const API_URL = 'http://18.231.195.189:3000';
 
 const productList = document.querySelector('#products');
 const addProductForm = document.querySelector('#add-product-form');
